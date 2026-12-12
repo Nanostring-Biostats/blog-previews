@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/multiomics-alignment-CLI/index.html",
       "/posts/breast-wtx/index.html",
       "/posts/multi-state-annot/index.html",
       "/posts/environment-embedding/index.html",
