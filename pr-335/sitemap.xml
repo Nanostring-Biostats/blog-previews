@@ -2,294 +2,294 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/wtx-guide-launcher-post/launcher.html</loc>
-    <lastmod>2026-12-14T22:32:10.031Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.173Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/visualize-cellular-neighborhood-in-gallery-mode/index.html</loc>
-    <lastmod>2026-12-14T22:32:10.029Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.171Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/vignette-basic-analysis-updated/03_DE.html</loc>
-    <lastmod>2026-12-14T22:32:09.971Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.112Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/vignette-basic-analysis-updated/01_preprocessing.html</loc>
-    <lastmod>2026-12-14T22:32:09.971Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.112Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/transcript-segmentation/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.968Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.110Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/squidpy-essentials/squidpy-essentials.html</loc>
-    <lastmod>2026-12-14T22:32:09.951Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.092Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/spatial-discovery-tips/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.745Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.874Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/smiDE/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.715Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.840Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/segmentation-error/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.663Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.786Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/rss/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.633Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.757Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/panel-comparison/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.555Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.673Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/normalization/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.535Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.653Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-rois/cosmx-rois.html</loc>
-    <lastmod>2026-12-14T22:32:09.273Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.415Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-ome-tiff/cosmx-ome-tiff.html</loc>
-    <lastmod>2026-12-14T22:32:09.265Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.409Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-cosmx-basics/using-napari-cosmx.html</loc>
-    <lastmod>2026-12-14T22:32:09.230Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.372Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-3d-multiomics/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.135Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.275Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/multiomics-hieratype/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.817Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.953Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/multiomics-alignment-CLI/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.707Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.834Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/marker-gene-smoothing/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.695Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.822Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/insitucor/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.639Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.762Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/image-segmentation-models/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.334Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.433Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/high-plex-spatial/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.132Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.218Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/geomx_vignette/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.108Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.194Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/flat-file-exports/flat-files-compare.html</loc>
-    <lastmod>2026-12-14T22:32:08.036Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.126Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/deriving-cell-polygons-from-transcript-locations/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.033Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.124Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/composite-images/making-composite-images.html</loc>
-    <lastmod>2026-12-14T22:32:08.030Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.122Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/cell-typing-strategies/cell-typing-strategies.html</loc>
-    <lastmod>2026-12-14T22:32:08.026Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.119Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/cell-typing-basics/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.024Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.117Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/big-data/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.013Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.106Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/background/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.752Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.823Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/aligned_rna_exp_matrix/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.709Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.776Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/DE-guide/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.682Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.747Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/license.html</loc>
-    <lastmod>2026-12-14T22:32:07.677Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.743Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/guides/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.325Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.385Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/bbytes/pub_tracker/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.325Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.384Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/bbytes/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.318Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.378Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/about.html</loc>
-    <lastmod>2026-12-14T22:32:07.298Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.357Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/bbytes/de_explorer/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.316Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.375Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/bbytes/proj_animation/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.319Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.378Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/cookie_policy.html</loc>
-    <lastmod>2026-12-14T22:32:07.325Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.385Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.677Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.743Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/link-to-code.html</loc>
-    <lastmod>2026-12-14T22:32:07.677Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.743Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/GeoMx-scMask-generation/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.707Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.775Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/auto-cluster-naming/index.html</loc>
-    <lastmod>2026-12-14T22:32:07.746Z</lastmod>
+    <lastmod>2026-12-16T19:06:01.817Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/batchcorrection/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.013Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.106Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/breast-wtx/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.024Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.116Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/cell-typing-cheat-sheets/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.025Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.118Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/cellular-neighborhoods/cellular-neighborhoods.html</loc>
-    <lastmod>2026-12-14T22:32:08.026Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.119Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/cosmx-cell-profiles/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.032Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.123Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/environment-embedding/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.035Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.125Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/fov-qc/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.039Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.129Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/h5ad_conversion/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.129Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.215Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/hybrid-reference-profiles/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.133Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.219Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/immune-cell-typing-smooth/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.637Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.761Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/insitudiff/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.639Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.763Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/multi-state-annot/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.700Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.827Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/multiomics-alignment/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.713Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.839Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/nanoU/index.html</loc>
-    <lastmod>2026-12-14T22:32:08.817Z</lastmod>
+    <lastmod>2026-12-16T19:06:02.953Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-alignment-tools/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.204Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.345Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-cosmx-intro/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.265Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.409Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-protein-stitching/napari-cosmx-protein-stitching.html</loc>
-    <lastmod>2026-12-14T22:32:09.273Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.415Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/napari-stitching/napari-cosmx-stitching.html</loc>
-    <lastmod>2026-12-14T22:32:09.518Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.634Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/on-cell-typing-with-marker-genes/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.535Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.653Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/pearsonpca/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.555Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.673Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/segmentation-error-evaluation/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.662Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.784Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/seurat-cosmx-basics/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.682Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.806Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/spatial-algorithm-zoo/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.715Z</lastmod>
+    <lastmod>2026-12-16T19:06:03.840Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/spatial-plotting/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.935Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.076Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/subcellular/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.960Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.101Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/tree-cell-typing/index.html</loc>
-    <lastmod>2026-12-14T22:32:09.970Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.111Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/vignette-basic-analysis-updated/02_exploratory_analysis.html</loc>
-    <lastmod>2026-12-14T22:32:09.971Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.112Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/vignette-basic-analysis/index.html</loc>
-    <lastmod>2026-12-14T22:32:10.025Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.168Z</lastmod>
   </url>
   <url>
     <loc>https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/visuals-reduce-whitespace/index.html</loc>
-    <lastmod>2026-12-14T22:32:10.031Z</lastmod>
+    <lastmod>2026-12-16T19:06:04.173Z</lastmod>
   </url>
 </urlset>
