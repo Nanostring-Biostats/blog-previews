@@ -256,6 +256,24 @@ cookieconsent.run({
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Conclusion</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conclusion.html" class="sidebar-item-text sidebar-link"><i class="bi bi-check-square-fill" role="img">
+</i> 
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Next Steps</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./resources.html" class="sidebar-item-text sidebar-link">
@@ -296,7 +314,7 @@ cookieconsent.run({
 
 <section id="preface" class="level1 unnumbered">
 <h1 class="unnumbered">Preface</h1><p><img src="assets/mouse-in-space.png" title="A Field Guide for Mouse Whole Transcriptome CosMx<sup>®</sup> SMI Analysis" class="quarto-cover-image img-fluid"></p>
-<p>In <a href="https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/guides/the-wtx-guide/">The WTX Guide</a>, we compared spatial transcriptomics analysis to navigating a new cosmic frontier. While our first expedition launched into human tissue, <strong>Mission: Mus</strong> puts our exploration towards <em>Mus musculus</em> following the release of the CosMx<sup>®</sup> Mouse Whole Transcriptome (MWTX) panel.</p>
+<p>In <a href="https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/guides/the-wtx-guide/"><em>The WTX Guide</em></a>, we compared spatial transcriptomics analysis to navigating a new cosmic frontier. While our first expedition launched into human tissue, <strong>Mission: Mus</strong> puts our exploration towards <em>Mus musculus</em> following the release of the CosMx<sup>®</sup> Mouse Whole Transcriptome (MWTX) panel.</p>
 <p>When we first updated <em>The WTX Guide</em> for the MWTX launch, we noted that the core analytical framework closely parallels human WTX workflows—from hybrid R/Python <code>AnnData</code> ingestion and <code>scPearsonPCA</code> dimensionality reduction to <code>novae</code> spatial domains. Rather than duplicating every conceptual deep dive or forcing you to sift through human-centric examples, <strong>Mission: Mus</strong> strips the workflow down to a focused, end-to-end field manual built specifically around mouse WTX data.</p>
 <section id="what-changes-on-this-expedition" class="level2">
 <h2 class="anchored" data-anchor-id="what-changes-on-this-expedition">What Changes on This Expedition</h2>
@@ -304,7 +322,8 @@ cookieconsent.run({
 <ul>
 <li><strong>FOV &amp; Cell-Level QC:</strong> Updating <code>runFOVQC</code> with mouse WTX barcode patterns (<code>Mm_WTX</code>) and tuning count, feature, and spatial Signal-to-Background Ratio (<code>SBR</code>) thresholds for mouse tissue morphology.</li>
 <li><strong>Spatial Domains (<code>novae</code>):</strong> Swapping human pretrained checkpoints for mouse-specific foundation models (such as <code>prism-oncology/novae-brain-0</code>) prior to fine-tuning.</li>
-<li><strong>Cell Typing:</strong> Because pre-trained <code>HieraType</code> models are not yet available for mouse, this workflow pivots directly to unsupervised Leiden clustering, spatial visualization, and canonical MGI (<code>TitleCase</code>) marker gene annotation. An upcoming HieraType package is around the corner so stay tuned for an update.</li>
+<li><strong>Cell Typing:</strong> Because pre-trained <code>HieraType</code> models are not yet available for mouse, this workflow pivots directly to unsupervised Leiden clustering, spatial visualization, and canonica marker gene annotation. An upcoming HieraType package is around the corner so stay tuned for an update.</li>
+<li><strong>Pathway Analysis:</strong> The human WTX analysis used the PROGENy database, which is well-suited for cancer tissue. Because this mouse field guide uses an embryonic sample, we omit PROGENy here. For more general pathway-scoring approaches applicable to mouse data, see the <a href="https://nanostring-biostats.github.io/CosMx-Analysis-Scratch-Space/posts/vignette-basic-analysis-updated/02_exploratory_analysis.html#pathway">pathway analysis section</a> on our main Scratch Space site.</li>
 </ul>
 </section>
 <section id="how-to-use-this-field-guide" class="level2">
